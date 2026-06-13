@@ -1,0 +1,9 @@
+{
+  "backends": [
+    "http://localhost:8081",
+    "http://localhost:8082"
+  ],
+  "timeout": 5000,
+  "retryAttempts": 2
+}
+

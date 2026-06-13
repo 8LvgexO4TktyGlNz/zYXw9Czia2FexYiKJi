@@ -1,0 +1,47 @@
+{
+  "name": "my-qwik-empty-starter",
+  "description": "Blank project with routing included",
+  "engines": {
+    "node": "^18.17.0 || ^20.3.0 || >=21.0.0"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx concurrently \"cd frontend && vite --mode ssr\" \"node backend/server.js\" \"node backend2/server.js\"",
+    "dev:frontend": "cd frontend && vite --mode ssr",
+    "dev:backend1": "node backend/server.js",
+    "dev:backend2": "node backend2/server.js",
+    "build": "cd frontend && qwik build",
+    "build.client": "cd frontend && vite build",
+    "build.preview": "cd frontend && vite build --ssr src/entry.preview.tsx",
+    "build.types": "cd frontend && tsc --incremental --noEmit",
+    "preview": "cd frontend && qwik build preview && vite preview --open",
+    "start": "cd frontend && vite --open --mode ssr",
+    "fmt": "prettier --write .",
+    "fmt.check": "prettier --check .",
+    "lint": "eslint \"frontend/src/**/*.ts*\"",
+    "qwik": "qwik"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@builder.io/qwik": "^1.20.0",
+    "@builder.io/qwik-city": "^1.20.0",
+    "@eslint/js": "^9",
+    "@types/node": "20.19.0",
+    "eslint": "9.32.0",
+    "eslint-plugin-qwik": "^1.20.0",
+    "globals": "16.4.0",
+    "prettier": "3.6.2",
+    "qwik": "^1.0.57",
+    "typescript": "5.4.5",
+    "typescript-eslint": "8.38.0",
+    "typescript-plugin-css-modules": "latest",
+    "undici": "*",
+    "vite": "^7.3.5",
+    "vite-tsconfig-paths": "^4.2.1"
+  }
+}
+
